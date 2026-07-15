@@ -1,0 +1,114 @@
+
+body {
+    background-color: #171717;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+a {
+    color: #ffffff;
+    text-decoration: none;
+    margin-left: 15px;
+    font-size: 14px;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+input[type="text"]:not(.advanced-input) {
+    width: 500px;
+    padding: 10px;
+    border-radius: 24px;
+    border: 1px solid #4f4f4f;
+    outline: none;
+    background-color: #202124;
+    color: white;
+}
+
+.navbar {
+    display: flex;
+    justify-content: flex-end;
+    padding: 20px;
+}
+
+form:not(.advanced-form) {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-top: 150px;
+}
+
+button {
+    margin-top: 15px;
+    padding: 10px 20px;
+    background-color: #303134;
+    color: #e8eaed;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #3c4043;
+}
+
+.advanced-form {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    justify-content: flex-start !important;
+    max-width: 650px;
+    margin: 80px auto !important;
+    padding: 20px;
+}
+
+.advanced-form h2 {
+    color: #e8eaed !important;
+    font-size: 24px;
+    margin-bottom: 30px;
+    font-weight: normal;
+}
+
+.input-group {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    margin-bottom: 15px;
+}
+
+.input-group label {
+    color: #e8eaed !important;
+    font-size: 14px;
+    text-align: left;
+    width: 220px;
+}
+
+.advanced-form input[type="text"] {
+    width: 400px !important;
+    height: 35px !important;
+    border-radius: 4px !important;
+    border: 1px solid #3c4043 !important;
+    background-color: #202124 !important;
+    color: white !important;
+    padding: 5px 10px !important;
+}
+
+.advanced-btn {
+    align-self: flex-end;
+    background-color: #3562b3 !important;
+    color: white !important;
+    border: none !important;
+    padding: 10px 15px !important;
+    border-radius: 4px !important;
+    cursor: pointer;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+.advanced-btn:hover {
+    background-color: #4b82e3 !important;
+}
